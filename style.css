@@ -1,0 +1,105 @@
+*{
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+
+
+
+
+
+
+
+body{
+    background-image:url(fundocozinha.jpg);
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-style: italic;
+    color: beige;
+}
+
+
+.landing-pai{
+
+    background-color: rgb(170, 2, 2);
+    width: 900px;
+    height: 500px;
+    display: flex;
+    border-radius: 70px;
+    border: 3px solid grey;
+    box-shadow: 15px 15px 20px black;
+    
+}
+
+.lado-esquerdo{
+    width: 40%;
+    display: center;
+    flex-direction: column-reverse;
+    padding: 40px;
+    justify-content: center;
+    
+    
+
+    
+}
+
+.lado-direito{
+    width: 67%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    
+    
+}
+
+.lado-direito img{
+    filter: drop-shadow(15px 15px 20px black);
+
+}
+
+.lado-esquerdo h2{
+    font-size: 25px;
+
+}
+
+.texto{
+    margin-bottom: 20px;
+    font-size: 15px;
+
+}
+
+
+.dados{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.dados input{
+    padding: 5px;
+
+}
+
+.dados button{
+    padding: 5px;
+    background-color: rgb(51, 0, 0);
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+
+
+.dados button:hover{
+    background-color: rgb(158, 12, 36);
+    font-size: 15px;
+
+}
